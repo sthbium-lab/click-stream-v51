@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "holy-wind-8d8f",
+  "main": "worker.js",
+  "compatibility_date": "2026-04-01",
+  "assets": {
+    "directory": "."
+  },
+  "kv_namespaces": [
+    {
+      "binding": "CLICK_STREAM_DB",
+      "id": "9c4301e1592c4640908c7a6638ea20d1"
+    }
+  ]
+}
